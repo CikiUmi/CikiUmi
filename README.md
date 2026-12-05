@@ -29,11 +29,13 @@ I'm also part of <a href="https://github.com/detached-brains">𝔇𝔢𝔱𝔞�
 </p>
 
 <p align="center"> 
+<!-- 
   <a href="https://detached-brains.itch.io/fortuna-favors">
     <img src="https://raw.githubusercontent.com/detached-brains/.github/main/profile/forutna-favors-cover.png" alt="Fortuna Favors on itch.io" width="250">
   </a>
   <br>
   <br>
+-->
   <a href="https://detached-brains.itch.io/fortuna-favors">
     <img src="https://img.shields.io/badge/Play%20on-itch.io-FA5C5C?logo=itchdotio&logoColor=white" alt="Play on itch.io">
   </a>
