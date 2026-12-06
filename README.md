@@ -3,10 +3,9 @@ I'm a Software Development Engineering student!
 I love building data structures, working with databases, software architecture, UI/UX, and I'm always learning new tools.
 
 <!--
----
 
 <h3 align="center"> 
-✦•┈๑⋅⋯ Sᴏᴍᴇ ᴏғ ᴍʏ Pʀᴏᴊᴇᴄᴛs ⋯⋅๑┈·✦
+✦•┈๑⋅⋯ Sᴏᴍᴇ Usᴇғᴜʟ Pʀᴏᴊᴇᴄᴛs⋯⋅๑┈·✦
   </h3>
 
 ### ✃ ˎˊ˗﹒[Title](github link)
